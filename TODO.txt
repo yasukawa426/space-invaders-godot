@@ -31,3 +31,7 @@ Game:
 	[ ] main menu
 	[ ] gameover and retry
 	[ ] pause - gray tint to screen and a "- PAUSED -" at the center?
+
+
+
+"We just outsourced every extra energy to your ship. You should be able to move and shoot faster and take more hits" during the final boss or somethign and a glow effect before the dialog around the ship
