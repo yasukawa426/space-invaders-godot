@@ -65,12 +65,21 @@ func _shoot() -> void:
 	
 	add_sibling(missile)
 	$ShootAudioStreamPlayer.play()
+	
+	_can_fire = false
+
+
 func _die() -> void:
-	set_deferred("visible", false)
+	#TODO: add explosions visuals bom bom bomb ombvomb
+	#set_deferred("visible", false)
 	_can_act = false
+	
+	$DeathAudioStreamPlayer.play()
 
 	$Hitbox.set_deferred("monitoring", false)
 	$Hitbox.set_deferred("monitorable", false)
+
+
 
 func _on_missile_destroyed():
 	_can_fire = true
