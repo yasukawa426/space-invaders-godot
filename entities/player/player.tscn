@@ -2,10 +2,18 @@
 
 [ext_resource type="Script" uid="uid://dh8bpdx86hy2v" path="res://entities/player/player.gd" id="1_abrql"]
 [ext_resource type="Texture2D" uid="uid://dy51uve3psgyc" path="res://entities/player/Ship.png" id="1_symyc"]
+[ext_resource type="AudioStream" uid="uid://cy7wsbe7rmi6y" path="res://entities/player/laser gun.wav" id="3_bls4j"]
+[ext_resource type="AudioStream" uid="uid://ba15fcc5mus8e" path="res://entities/player/Retro Impact Punch 07.wav" id="4_bls4j"]
+[ext_resource type="AudioStream" uid="uid://drpun1rph6888" path="res://entities/player/Retro Explosion Swoshes 04.wav" id="5_fkugw"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_symyc"]
 radius = 6.0
 height = 16.0
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_sglur"]
+random_pitch = 1.2599211
+streams_count = 1
+stream_0/stream = ExtResource("3_bls4j")
 
 [node name="Player" type="CharacterBody2D" unique_id=108294258 groups=["scalable_entites"]]
 z_index = 10
@@ -26,5 +34,16 @@ collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=903470226]
 shape = SubResource("CapsuleShape2D_symyc")
+
+[node name="ShootAudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1591174084]
+stream = SubResource("AudioStreamRandomizer_sglur")
+volume_db = -5.0
+
+[node name="HurtAudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1732383209]
+stream = ExtResource("4_bls4j")
+volume_db = -9.0
+
+[node name="DeathAudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1593604886]
+stream = ExtResource("5_fkugw")
 
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
