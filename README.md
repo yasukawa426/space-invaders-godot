@@ -33,6 +33,9 @@ WIP <br>
 
 ### Credits
 RADIOACTIVE13 palette by Miguel Lucero -- https://lospec.com/palette-list/radioactive13 <br/>
+#### Audio
 200 Free SFX by Kronbits - https://kronbits.itch.io/freesfx <br/>
+Game Sound Effects by Mavin Z - https://marvinz.itch.io/game-sound-fx
+#### Shaders
 VHS and CRT monitor effect by pend00 - godotshaders.com/shader/VHS-and-CRT-monitor-effect
 Teleport effect by pend00 - https://godotshaders.com/shader/teleport-effect/
