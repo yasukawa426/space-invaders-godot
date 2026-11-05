@@ -93,6 +93,8 @@ func _on_hitbox_area_entered(_area: Area2D) -> void:
 		
 		$HurtAudioStreamPlayer.play()
 	else:
+		$BeforeDeathAudioStreamPlayer.play()
+		await HitStopManager.hit_stop(HitStopManager.Duration.SHORT)
 		died.emit()
 		_die()
 

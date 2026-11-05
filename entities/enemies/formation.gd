@@ -201,3 +201,8 @@ func _reset_formation(columns: int, rows: int) -> void:
 	
 	_shoot_timer.start(_enemy_charge_delay)
 	formation_ready.emit(_total_enemies)
+
+func show_scary_face() -> void:
+	for enemy in get_children():
+		if enemy is Enemy:
+			enemy.show_scary_face()

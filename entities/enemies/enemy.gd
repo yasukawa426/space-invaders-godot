@@ -4,7 +4,7 @@ signal died(score: int)
 ## Emitted whenever the finished charging and should shoot a bullet. The formation should spawn a bullet as a sibling when this happens. "bullet_spawn_position" is the global position of the bullet spawn marker.
 signal finished_charging(bullet_global_spawn_position: Vector2)
 
-enum  Types {
+enum Types {
 	ANGEL, ## Furthest row. 30 points.
 	TENTACLE, ## Middle row. 20 points.
 	SQUARE, ## Front row, 10 points.
@@ -82,7 +82,7 @@ func move() -> void:
 	if _animator.frame == 0:
 		_animator.frame = 1
 	else:
-		_animator.frame = 0 
+		_animator.frame = 0
 
 
 ## Got shot - body is the bullet
@@ -109,3 +109,6 @@ func _on_charge_timer_timeout() -> void:
 
 func _change_shader_progress(value: float) -> void:
 	material.set_shader_parameter("progress", value)
+
+func show_scary_face() -> void:
+	_animator.frame = 2

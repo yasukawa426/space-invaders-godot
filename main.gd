@@ -39,3 +39,12 @@ func _on_player_damaged(hp: int) -> void:
 	await HitStopManager.hit_stop(HitStopManager.Duration.TINY)
 	$Player/Camera.add_trauma(0.2)
 	$HUD.player_damaged(hp)
+
+## Player died:
+## Formation stops moving, screen shatters, super screenshake, on the hit - big hitstop, formation becomes possesed.
+func _on_player_died() -> void:
+	$Enemies/MoveTimer.stop_timers()
+	$Enemies/ShootTimer.stop()
+	$Player/Camera.add_trauma(0.5)
+	
+	$Enemies/Formation.show_scary_face()

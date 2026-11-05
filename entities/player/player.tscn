@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://cy7wsbe7rmi6y" path="res://entities/player/laser gun.wav" id="3_bls4j"]
 [ext_resource type="AudioStream" uid="uid://ba15fcc5mus8e" path="res://entities/player/Retro Impact Punch 07.wav" id="4_bls4j"]
 [ext_resource type="AudioStream" uid="uid://drpun1rph6888" path="res://entities/player/Retro Explosion Swoshes 04.wav" id="5_fkugw"]
+[ext_resource type="AudioStream" uid="uid://ch5apl7uj10lv" path="res://entities/player/Retro Blip 15.wav" id="6_8fjmc"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_symyc"]
 radius = 6.0
@@ -45,5 +46,8 @@ volume_db = -9.0
 
 [node name="DeathAudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1593604886]
 stream = ExtResource("5_fkugw")
+
+[node name="BeforeDeathAudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=514357501]
+stream = ExtResource("6_8fjmc")
 
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

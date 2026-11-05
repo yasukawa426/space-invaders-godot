@@ -32,12 +32,19 @@ func _update_cracks(hp: int) -> void:
 	else:
 		tween.tween_property(node, "modulate:a", 0.0, cracks_transition_time)
 	
+func _update_vignette(hp: int) -> void:
+	$Overlays/ScreenDistortion.material.set_shader_parameter("vignette_intensity", VIGNETTE_INTENSITY[hp])
+	
 
 func player_damaged(hp: int) -> void:
 	_hit_flash()
 	_update_cracks(hp)
+	_update_vignette(hp)
 	$UI/HealthBar.value = hp
 
 
 func player_healed(hp: int) -> void:
 	_update_cracks(hp)
+func _on_player_died() -> void:
+	_hit_flash()
+	$Overlays/ScreenDistortion.material.set_shader_parameter("discolor", true)
