@@ -28,6 +28,7 @@ func _process(_delta: float) -> void:
 			$Player/Player._on_hitbox_area_entered(Area2D.new())
 		if Input.is_action_just_pressed("debug_heal"):
 			$Player/Player._reset()
+			$HUD.player_healed(4)
 
 ## Enemy died, increase score
 func _on_grid_formation_enemy_died(score: int, _alive_enemies: int) -> void:

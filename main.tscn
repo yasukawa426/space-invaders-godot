@@ -175,8 +175,18 @@ offset_right = 256.0
 offset_bottom = 240.0
 texture = ExtResource("13_w48qg")
 
-[node name="HitFlash" type="ColorRect" parent="HUD/Overlays" unique_id=1821543547]
+[node name="HitFlashRed" type="ColorRect" parent="HUD/Overlays" unique_id=1821543547]
 modulate = Color(0.25882354, 0.17254902, 0.2, 0)
+z_index = 9
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HitFlashBlue" type="ColorRect" parent="HUD/Overlays" unique_id=977358988]
+modulate = Color(0.3019608, 0.39215687, 0.4627451, 0)
 z_index = 9
 layout_mode = 1
 anchors_preset = 15
@@ -221,3 +231,5 @@ environment = SubResource("Environment_2cqfq")
 [connection signal="formation_reseting" from="Enemies/Formation" to="Enemies/MoveTimer" method="_on_grid_formation_formation_reseting"]
 [connection signal="formation_reseting" from="Enemies/Formation" to="Player/Player" method="_on_grid_formation_formation_reseting"]
 [connection signal="damaged" from="Player/Player" to="." method="_on_player_damaged"]
+[connection signal="died" from="Player/Player" to="." method="_on_player_died"]
+[connection signal="died" from="Player/Player" to="HUD" method="_on_player_died"]
