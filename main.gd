@@ -1,7 +1,7 @@
 extends Node2D
 @onready var packed_enemy: PackedScene = preload("res://entities/enemies/enemy.tscn")
 @export var ENTITIES_SCALING: float = 0.6
-@onready var is_debug = OS.is_debug_build()
+@onready var is_debug = true
 
 var current_score: int = 0
 
