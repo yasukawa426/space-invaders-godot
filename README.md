@@ -3,11 +3,28 @@
 
 ## Game 3 of 20 - Space Invaders
 
-The focus of this game is creating all the art (and maybe the OST) myself. I'll be creating the pixel art using [LibreSprite](https://libresprite.github.io/#!/). I also changed the theme a bit, instead of aliens, angels are invading Earth. 
+This one is a Space Invaders clone, but with one catch: I made all the art myself. I drew all the sprites using [LibreSprite](https://libresprite.github.io/#!/). I also changed the theme a bit. Instead of aliens, angels are invading Earth. 
 
-### Gameplay
-WIP <br>
-<img src="https://github.com/yasukawa426/space-invaders-godot/blob/master/doc/mockup.png" alt="Mockup print" width="400">
+Once again, I suffered a lot from scope creep. I planned tons of features: you couldn't let Earth get hit by lasers, there would be dialogs between waves, a boss fight, etc. After a while, tho, I started getting demotivated by the huge growing mountain of things to do. I decided to move on and start the next game. The game is mostly done, without all the extra stuff, with only a couple of sound and visual effects missing. 
+<!-- The focus of this game is creating all the art (and maybe the OST) myself. I'll be creating the pixel art using [LibreSprite](https://libresprite.github.io/#!/). I also changed the theme a bit, instead of aliens, angels are invading Earth.  -->
+
+### Gameplay Video
+[![Game Screenshot](http://img.youtube.com/vi/up52H5MCpaY/0.jpg)](https://youtu.be/up52H5MCpaY)
+
+### Mechanics
+It plays exactly like Space Invaders. There is a wave of invaders coming towards you. They periodically shoot at you, and the formation gets faster as the enemies are killed. Enemies' halos light up when they're charging an attack.
+
+The player can move left and right, and shoot. The player can only have one bullet on the screen at a time. The player has 4 HP, meaning they die on the 4th hit. 
+
+Nothing happens when the aliens reach Earth lol.
+
+### Controls
+- AD - Move
+- Space Bar, Left Mouse Button - Shoot
+- R - Reset Alien Formation
+- T - Heal Player
+- Y - Damage Player
+
 ### Goals
 - [X] Art
   - [X] Player ship
