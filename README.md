@@ -20,13 +20,13 @@ WIP <br>
   - [X] Enemies will move together in a grid. They cross the screen horizontally before dropping vertically and reversing their direction
 - [X] Add bombs/bullets that the enemies drop. The player’s rockets can destroy enemy bullets
 - [X] Make sure that the player’s bullets will destroy invaders, and the invader bullets will destroy the player
-- [ ] Add a UI that tracks the player score and lives left. The player starts with three lives
-- [ ] Add sound effects (shooting, hit, music, game over, etc)
+- [X] Add a UI that tracks the player score and lives left. The player starts with three lives
+- [X] Add sound effects (shooting, hit, music, game over, etc)
 ### Bonus
 - [ ] Shield protecting Earth that can take  ~3 hits
   - [ ] Shield gets visually weaker the lower the health 
 - [ ] Destroyed Earth art
-- [ ] Tons of effects?!?! (particles, screen shake, sounds, shaders, etc)
+- [X] Tons of effects?!?! (particles, screen shake, sounds, shaders, etc)
 - [ ] Add scaling difficulty based on something (faster enemies, more bullets?)
 - [ ] Biblical accurate angel boss fight with epic music????
 - [ ] A portrait for the mc? (probably not tho. idk how to draw)
